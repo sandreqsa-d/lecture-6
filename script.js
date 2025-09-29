@@ -13,6 +13,7 @@ async function downloadonebyone() {
 }
 downloadonebyone();
 
+
 // Part B – Parallel with Promise.all
 // Write an async function that downloads all three movies at the same time.
 // Use Promise.all and print the array of results.
